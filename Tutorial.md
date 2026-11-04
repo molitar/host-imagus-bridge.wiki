@@ -97,14 +97,16 @@ When the check finishes, the spinner turns into one of three marks:
 | Mark | Meaning |
 |---|---|
 | **−** (a minus sign in a circle, "half minus") | A playable video was found and verified. Right-click the card to play it. |
-| **'** (an apostrophe) | A landing page: the page behind the card has no video of its own (or the source is down, or autoplay is blocked). Nothing plays; the picture opens as usual. Hover the card again to scan it again. |
-| **!** (an exclamation mark) | HIB recognised the card but could not find or verify a video source ("Media unavailable"). |
+| **'** (an apostrophe) | A landing page: the page behind the card has no video of its own (or autoplay is blocked). Nothing plays; the picture opens as usual. Hover the card again to scan it again. |
+| **!** (an exclamation mark) | A dead source: the link behind the card is dead (for example a 404 page), the site is down, or the video type or player is not supported. Nothing plays. Hover the card again later to try again. |
 
 ![Ready to play: the minus mark](images/tutorial/16-ready.jpg)
 
 ![Landing page: the apostrophe](images/tutorial/17-landing.jpg)
 
-*(The exclamation mark has no picture here yet.)*
+![Dead link: the exclamation mark](images/tutorial/20-dead-link.jpg)
+
+*(Versions before 3.0.2 show the apostrophe for a dead source too; the exclamation mark returns in 3.0.2.)*
 
 ## 9. Right-click to play
 
