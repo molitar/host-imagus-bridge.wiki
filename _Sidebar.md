@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Tutorial]]
+- [[Pictures, Gallery and Player|Tutorial-Pictures-Gallery-and-Player]]
 - [[User Guide]]
 - [[Installing a Preview Build]]
 
