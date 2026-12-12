@@ -10,6 +10,7 @@ Host Imagus Bridge is a Firefox add-on that works next to [Imagus Reborn](https:
 - [[Tutorial: Pictures, Gallery and Player|Tutorial-Pictures-Gallery-and-Player]]: add a site for pictures and video, the HIB gallery with Previous and Next arrows, and the HIB player with its full controls
 - [[User Guide]]: everything HIB does: the toolbar popup, the player, the Tools page, backups, reporting a problem
 - [[Installing a Preview Build]]: how to try a pre-release version before Mozilla has signed it
+- [[FFmpeg Companion]]: the optional helper that converts videos nothing else can play and downloads as one .mkv file
 
 **Links**
 

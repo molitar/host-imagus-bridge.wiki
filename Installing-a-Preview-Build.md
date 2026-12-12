@@ -22,7 +22,11 @@ Firefox Developer Edition, Nightly and ESR can run unsigned add-ons:
 2. Search for `xpinstall.signatures.required` and set it to `false`.
 3. Open the Add-ons page (`about:addons`), click the gear icon and choose **Install Add-on From File...**, then pick the `.xpi`.
 
-Regular release Firefox ignores this setting. A preview build installs over 3.0.0 (and 2.1.5, the same add-on) and keeps your settings.
+Regular release Firefox ignores this setting. A preview build installs over 3.1.0, 3.0.x and 2.1.5 (the same add-on) and keeps your settings.
+
+## The FFmpeg Companion (optional)
+
+The companion is a separate download on the same Releases page (`HIB-FFmpeg-Companion-<version>.zip`). You do not need it to use HIB. See [[FFmpeg Companion]] for what it does and how to set it up.
 
 ## After installing
 

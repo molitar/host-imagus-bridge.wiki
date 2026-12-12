@@ -37,9 +37,10 @@ When the page has finished loading, the spinner disappears and a **steady dashed
 ![The HIB gallery with Previous and Next arrows, a picture counter and a close button](images/tutorial-3.1/05-gallery-open.png)
 
 - **Previous and Next arrows** at the left and right edges step through the pictures (the left and right arrow keys work too).
-- **The counter** at the top centre shows where you are, for example **1 / 4**.
-- **The close button** at the top right closes the gallery. **Escape** closes it as well.
-- **It resizes like Imagus Reborn.** Turn the **mouse wheel** over the gallery: wheel up makes it larger, wheel down smaller. The size stays while you step through the pictures and goes back to normal the next time the gallery opens.
+- **The counter** at the top shows where you are, for example **1 / 4**, with the picture's **title** next to it and its **size in pixels** in the middle.
+- **Full screen and close** sit in the top right corner. **Escape** closes it as well.
+- **It resizes like Imagus Reborn.** Turn the **mouse wheel** over the gallery: wheel up makes it larger, wheel down smaller. The window stays centred and grows from the centre. **Hold the right mouse button** for about a second to go back to the normal size.
+- **Full size first.** HIB waits until it has found the largest version of a picture before it shows it, instead of showing a smaller copy and swapping it later.
 
 The gallery opens on top of the page and does not leave it, so the page behind stays exactly where you were.
 
@@ -63,7 +64,11 @@ Hover over a video card. A **dashed outline** appears around the thumbnail and t
 
 ![A dashed outline and a spinner while HIB locates the stream](images/tutorial-3.1/09-hover-locating-stream.png)
 
-HIB handles many kinds of streams, including ones Firefox cannot play natively. Types: HLS (.m3u8), including AES-encrypted streams; MPEG-DASH (.mpd); fragmented MP4 streams; MP4; M4V; WebM; OGV; HEVC / H.265 (beta, through a decoder already on your computer); streams from JW Player; Video.js; Plyr; hls.js; dash.js; Shaka Player; Flowplayer; nPlayer; KVS-based players that offer several resolutions; embedded players in frames; pages with no direct video address (Capture streams, beta); Reddit-hosted video; RedGIFs video. Subtitles: styled ASS / SSA; SRT; VTT.
+HIB handles many kinds of streams, including ones Firefox cannot play natively. Types: HLS (.m3u8), including AES-encrypted streams; MPEG-DASH (.mpd); fragmented MP4 streams; MP4; M4V; MOV; MKV; WebM; OGV; HEVC / H.265 in MP4, MOV and MKV (through your graphics card when it can, otherwise HIB decodes it itself); Dolby Vision; streams from JW Player; Video.js; Plyr; hls.js; dash.js; Shaka Player; Flowplayer; nPlayer; KVS-based players that offer several resolutions; embedded players in frames; pages with no direct video address (Capture streams, beta); Reddit-hosted video; RedGIFs video. Sound: AAC, MP3, Opus, FLAC, and also AC-3, E-AC-3, DTS and PCM, which Firefox cannot play by itself. Subtitles: styled ASS / SSA; SRT; VTT.
+
+**Plain videos on any page.** A video placed straight on a page (even one with its own play controls) also opens in the HIB player with a right-click. Where the browser cannot play a page's video by itself, a small **HIB badge** on it says so, and whether HIB will play the picture, the sound, or offer a download.
+
+**Saved card types keep working.** If you taught HIB a card with Pick Card, it ignores colour and highlight styling when it looks for cards, so a site that highlights the newest episode does not stop the other episodes from being found.
 
 ## 6. Right-click: the HIB player
 
@@ -71,8 +76,8 @@ Right-click the card that shows the ready mark. The **HIB player** opens on top 
 
 ![The HIB player with its full controls](images/tutorial-3.1/10-hib-player-controls.png)
 
-- **Title bar:** **Bar** (how see-through the control bar is), **Jump** (seconds for the Left and Right keys), **Volume step** (the Up and Down keys), and the **X** to close.
-- **Control bar:** play and pause, the time and the **seek bar**, mute, **volume with a percentage**, the **resolution** selector (here 720p), **A−** and **A+** for the subtitle size, the **download** button, **CC** for subtitles on and off, and **full screen**.
+- **Title bar:** **Bar** (how see-through the control bar is), **Jump** (seconds for the Left and Right keys), **Volume step** (the Up and Down keys), **Hide** (seconds before the control bar hides), and the **X** to close.
+- **Control bar:** play and pause, the time and the **seek bar**, mute, **volume with a percentage**, the **audio level** slider, the **resolution** selector (here 720p), **A−** and **A+** for the subtitle size, the **download** button, **CC** for subtitles on and off, and **full screen**.
 - **If your browser blocks autoplay** for the site, the player says so ("Autoplay permission disabled — click Play to start"). Press **Play**, and allow audio and video for the site to stop it asking.
 
 ![The HIB player in use](images/tutorial-3.1/11-hib-player-playing.png)
@@ -83,12 +88,20 @@ Right-click the card that shows the ready mark. The **HIB player** opens on top 
 - **Volume step:** how many percent the Up and Down arrow keys change the volume.
 - **Jump:** how many seconds the Left and Right arrow keys jump (5 to 30).
 - **Control-bar transparency:** the **Bar** control sets how see-through the control bar is.
-- **Resolution:** if the site offers another resolution, a selector appears in the player (and a **Quality** selector for HLS streams).
-- **Subtitles:** **CC** switches them on and off, and **A−** and **A+** make them smaller or larger. Pick the language, and set a default language in the toolbar popup.
+- **Audio level:** the slider next to the lightning icon starts in the middle at **100%**. Drag it **left to turn a loud site down** (to 1%, quieter than the volume slider can go) or **right to boost** a quiet one (to 400%). Near the middle it snaps back to 100%; double-click it to reset. The icon turns **blue** when the sound is turned down and **yellow** when it is boosted.
+- **Resolution:** if the site offers another resolution, a selector appears in the player (and a **Quality** selector for HLS streams). Switching **keeps your place** in the video. The resolution that is playing is always shown. Set the quality a video starts in under **Tools > Video Player > Preferred quality**; a resolution you pick in the player is remembered for that site.
+- **Subtitles:** **CC** switches them on and off, and **A−** and **A+** make them smaller or larger; the size is **remembered for each site**. A− and A+ are greyed out when the subtitles are part of the picture. Pick the language, and set a default language in the toolbar popup.
 - **Smart word wrapping:** plain-text subtitle files can have lines five or more rows long, broken in the middle of a sentence. HIB joins them back and wraps them evenly to the width of the player.
 - **Resumes** where you stopped each episode, even after a reload.
 - **Resizable window:** choose the default size of the video window in **Tools** (fit the screen, original, or a custom size), and resize it any time with the mouse wheel.
-- **Download parts** (optional, off by default, **Tools > Beta features**): save the video, the subtitle language you are watching, and a separate sound file when the stream has one.
+- **Download parts** (optional, off by default, **Tools > Beta features**): save the video, the subtitle language you are watching, and a separate sound file when the stream has one. With the optional [[FFmpeg Companion]] the button saves **one .mkv file** with picture, sound and the subtitles you tick instead.
+
+## 7. Optional extras
+
+- **Imagus Reborn sieves** (Tools > **Image Sieve**): import a sieve JSON file to teach HIB a new picture site without a new HIB version. Use the link on that page to open Tools in its own tab, so the file picker works.
+- **[[FFmpeg Companion]]**: a small optional helper program. With your own copy of FFmpeg it converts videos nobody else can play and saves downloads as one .mkv file.
+- **Automatic backups:** HIB saves your settings, sites and card rules as a dated bookmark once a day and a few minutes after you change your sites. **Tools > Restore Settings** lists them.
+- **Clearing caches:** **Clear HIB video cache** empties HIB's caches, and clearing your browsing history in Firefox does the same.
 
 ## What next
 

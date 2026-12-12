@@ -32,7 +32,9 @@ Switch HIB on or off for the current site, set the default volume, start muted, 
 - MP4, HLS and DASH videos, a seek bar that shows what is buffered, volume, full screen, adjustable jump and volume steps.
 - **Remembers where you stopped** each episode.
 - **Styled (ASS) subtitles** drawn with libass, plus SRT and VTT. Pick the language, make the text smaller or larger with **A−** / **A+**, switch the subtitles on and off with **CC**.
-- On sites that offer several resolutions (for example 360p / 480p / 720p / 1080p) a **Resolution** selector appears in the control bar, and HLS streams with several qualities get a **Quality** selector. They are mouse-only: the arrow keys keep meaning volume (↑ ↓) and jump (← →).
+- On sites that offer several resolutions (for example 360p / 480p / 720p / 1080p) a **Resolution** selector appears in the control bar, and HLS streams with several qualities get a **Quality** selector. Switching keeps your place. They are mouse-only: the arrow keys keep meaning volume (↑ ↓) and jump (← →).
+- **Audio level** slider: 100% in the middle (it snaps there), left to turn a too-loud site down to 1%, right to boost a quiet one to 400%.
+- **HEVC / H.265, Dolby Vision, MKV and MOV** play, and sound in **AC-3, E-AC-3, DTS and PCM** is decoded by HIB.
 - Video pieces are kept in memory only, one video at a time, and cleared when you close the player.
 
 ![Colours, italics, bold and sizes are kept](images/player-subtitle-colours.png)
@@ -43,21 +45,23 @@ Switch HIB on or off for the current site, set the default volume, start muted, 
 
 ## Optional: Download button
 
-In **Tools → Beta features** you can switch on a **Download button** in the player (off by default). It saves the video, **only the subtitle language you are watching**, and a separate sound file when the stream has one. Nothing is joined or converted.
+In **Tools → Beta features** you can switch on a **Download button** in the player (off by default). It saves the video, **only the subtitle language you are watching**, and a separate sound file when the stream has one. Nothing is joined or converted. With the optional [[FFmpeg Companion]] it saves **one .mkv file** with picture, sound and the subtitles you tick.
 
 ## Tools
 
 ![Tools](images/tools.png)
 
 - **Manage Sites** – the short list of sites HIB may act on.
-- **Media Display Size** – gallery and video size (automatic, 960×540 up to 4K, or custom) and the preferred video source.
-- **Beta features** (both off by default) – *Capture streams that have no direct address* and *HEVC video support* (HEVC plays through a decoder already on your computer; HIB installs nothing).
+- **Media Display Size** – gallery and video size (automatic, 960×540 up to 4K, or custom).
+- **Video Player → Preferred quality** – the quality a video starts in when it offers several. A quality you pick in the player for a site wins over it.
+- **Beta features** – *Capture streams that have no direct address*, *Download button in the player*, *HEVC video support*, *Fast scan on HTML5 pages*, and the optional *FFmpeg companion* (see [[FFmpeg Companion]]).
+- **Image Sieve** – import or export Imagus Reborn sieve JSON files so HIB can handle new picture sites without a new version.
 
 ![Manage Sites](images/manage-sites.png)
 
 ### Save and restore your settings
 
-Settings are saved as dated bookmarks in one HIB folder and restored from inside the toolbar: no file chooser, no copy and paste.
+Settings are saved as dated bookmarks in one HIB folder and restored from inside the toolbar: no file chooser, no copy and paste. HIB also makes an **automatic backup** once a day and a few minutes after your site list or card rules change; the newest 40 are kept, and an empty site list is never saved over a good backup.
 
 ![Save and restore settings](images/restore-settings.png)
 
